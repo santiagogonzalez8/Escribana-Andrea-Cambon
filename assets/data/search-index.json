@@ -1,0 +1,137 @@
+[
+  {
+    "id": "home",
+    "title": "Inicio – Andrea Cambón Escribana",
+    "description": "Escribana pública con más de 20 años de experiencia en Pocitos, Montevideo. Servicios notariales para personas y empresas.",
+    "content": "Andrea Cambón escribana pública Pocitos Montevideo Uruguay más de 20 años experiencia servicios notariales compraventa poderes sucesiones certificaciones contratos seguridad jurídica asesoramiento personalizado",
+    "url": "/",
+    "category": "Página principal",
+    "keywords": ["escribana", "notarial", "Pocitos", "Montevideo", "Uruguay", "Andrea Cambón"]
+  },
+  {
+    "id": "servicios",
+    "title": "Servicios Notariales – Andrea Cambón Escribana",
+    "description": "Todos los servicios notariales: compraventa, poderes, sucesiones, certificaciones y contratos en Pocitos, Montevideo.",
+    "content": "Servicios notariales integrales compraventa inmuebles vehículos poderes generales especiales exterior sucesiones herencia declaratoria herederos certificaciones firmas copias legalización apostilla contratos arrendamiento préstamo sociedad",
+    "url": "/servicios/",
+    "category": "Servicios",
+    "keywords": ["servicios notariales", "escribana", "Montevideo", "trámites"]
+  },
+  {
+    "id": "compraventa",
+    "title": "Compraventa Inmobiliaria – Andrea Cambón Escribana",
+    "description": "Gestión notarial completa en compraventa de inmuebles: estudio de títulos, promesas, escrituras e inscripciones en Montevideo.",
+    "content": "Compraventa inmobiliaria inmueble propiedad casa apartamento terreno estudio de títulos promesa compraventa escritura pública inscripción Registro Propiedad gravámenes hipotecas inhibiciones ITP tributos transferencia vehículos automotores rodado comprador vendedor Registro Nacional Vehículos Automotores escrituración",
+    "url": "/servicios/compraventa.html",
+    "category": "Servicio",
+    "keywords": ["compraventa", "inmueble", "escritura", "estudio de títulos", "promesa", "registro propiedad", "vehículo", "transferencia"]
+  },
+  {
+    "id": "poderes",
+    "title": "Poderes Notariales – Andrea Cambón Escribana",
+    "description": "Poderes generales, especiales y para el exterior. Revocación de poderes en Pocitos, Montevideo.",
+    "content": "Poder notarial general especial exterior apoderado poderdante representación legal administración bienes cobrar créditos judicial apostilla legalización La Haya BPS DGI banco trámites migratorios consulares sociedad empresa revocación poder amplio acotado administrativo",
+    "url": "/servicios/poderes.html",
+    "category": "Servicio",
+    "keywords": ["poder notarial", "poder general", "poder especial", "exterior", "representación", "apoderado", "revocación"]
+  },
+  {
+    "id": "sucesiones",
+    "title": "Sucesiones – Andrea Cambón Escribana",
+    "description": "Acompañamiento integral en sucesiones: declaratoria de herederos, inventario, partición y adjudicación en Montevideo.",
+    "content": "Sucesión herencia herederos fallecimiento causante declaratoria herederos ab intestato testamento ológrafo notarial apertura sucesión Juzgado inventario tasación bienes liquidación ITP partición adjudicación inscripción registro transferencia inmuebles vehículos cuentas bancarias acervo hereditario patrimonio",
+    "url": "/servicios/sucesiones.html",
+    "category": "Servicio",
+    "keywords": ["sucesión", "herencia", "herederos", "testamento", "declaratoria", "partición", "adjudicación", "fallecimiento"]
+  },
+  {
+    "id": "certificaciones",
+    "title": "Certificaciones Notariales – Andrea Cambón Escribana",
+    "description": "Certificación de firmas, copias de documentos y legalización para uso nacional e internacional en Montevideo.",
+    "content": "Certificación notarial firma autenticación copia certificada documento original legalización apostilla Convenio La Haya exterior embajada consulado título universitario banco BROU BPS DGI trámite migratorio visa fe pública identidad Suprema Corte Justicia validez internacional",
+    "url": "/servicios/certificaciones.html",
+    "category": "Servicio",
+    "keywords": ["certificación", "firma", "copia certificada", "apostilla", "legalización", "documento", "exterior"]
+  },
+  {
+    "id": "contratos",
+    "title": "Contratos Notariales – Andrea Cambón Escribana",
+    "description": "Redacción, revisión y protocolización de contratos civiles y comerciales en Pocitos, Montevideo.",
+    "content": "Contrato notarial arrendamiento alquiler inmueble urbano rural Ley Arrendamientos préstamo mutuo dinero garantía hipoteca prenda sociedad civil estatutos reglamento comercial cesión derechos confidencialidad prestación servicios protocolización protocolo fecha cierta revisión cláusula rescisión",
+    "url": "/servicios/contratos.html",
+    "category": "Servicio",
+    "keywords": ["contrato", "arrendamiento", "alquiler", "préstamo", "sociedad", "protocolización", "contrato civil", "contrato comercial"]
+  },
+  {
+    "id": "acerca",
+    "title": "Acerca de mí – Andrea Cambón Escribana",
+    "description": "Conocé la trayectoria de Andrea Cambón, escribana con más de 20 años de experiencia en Pocitos, Montevideo.",
+    "content": "Andrea Cambón escribana pública UDELAR Universidad República Facultad Derecho Suprema Corte Justicia habilitada función notarial Asociación Escribanos Uruguay AEU Pocitos Montevideo más de 20 años experiencia trayectoria formación continua atención personalizada transparencia rigor compromiso cercanía",
+    "url": "/acerca-de-mi/",
+    "category": "Información",
+    "keywords": ["Andrea Cambón", "escribana", "trayectoria", "UDELAR", "experiencia", "AEU", "Pocitos"]
+  },
+  {
+    "id": "contacto",
+    "title": "Contacto – Andrea Cambón Escribana",
+    "description": "Contactá a Andrea Cambón por WhatsApp, email o formulario. Respondemos a la brevedad.",
+    "content": "Contacto consulta WhatsApp teléfono email formulario mensaje esc.acambon@gmail.com +598 95 532 295 Pocitos Montevideo Uruguay lunes viernes horario oficina atención rápida respuesta",
+    "url": "/contacto/",
+    "category": "Contacto",
+    "keywords": ["contacto", "consulta", "WhatsApp", "email", "teléfono", "formulario"]
+  },
+  {
+    "id": "faq-titulos",
+    "title": "¿Qué es el estudio de títulos?",
+    "description": "El estudio de títulos verifica el historial jurídico del inmueble por los últimos 30 años para detectar gravámenes, hipotecas e inhibiciones.",
+    "content": "Estudio títulos análisis historial jurídico inmueble 30 años gravámenes hipotecas inhibiciones cargas ocultas inversión seguridad protección comprador vendedor Registro Propiedad",
+    "url": "/servicios/compraventa.html#estudio-titulos",
+    "category": "Pregunta frecuente",
+    "keywords": ["estudio de títulos", "gravámenes", "hipoteca", "inhibiciones", "registro"]
+  },
+  {
+    "id": "faq-apostilla",
+    "title": "¿Qué es la apostilla y cómo se obtiene?",
+    "description": "La apostilla del Convenio de La Haya valida documentos uruguayos para uso en el exterior. Se gestiona ante la Suprema Corte de Justicia.",
+    "content": "Apostilla Convenio La Haya documento uruguayo exterior validez internacional Suprema Corte Justicia plazo días hábiles legalización trámite país destino",
+    "url": "/servicios/certificaciones.html#apostilla",
+    "category": "Pregunta frecuente",
+    "keywords": ["apostilla", "La Haya", "exterior", "legalización", "Suprema Corte"]
+  },
+  {
+    "id": "faq-sucesion-plazo",
+    "title": "¿Cuándo conviene iniciar una sucesión?",
+    "description": "No hay plazo obligatorio para iniciar una sucesión, pero hacerlo cuanto antes evita complicaciones para vender bienes o acceder a cuentas.",
+    "content": "Sucesión plazo iniciar cuándo herencia bienes venta inmueble cuenta bancaria herederos regularizar patrimonio trámite juzgado",
+    "url": "/servicios/sucesiones.html#cuando-iniciar",
+    "category": "Pregunta frecuente",
+    "keywords": ["sucesión", "plazo", "herencia", "cuándo iniciar"]
+  },
+  {
+    "id": "faq-poder-exterior",
+    "title": "¿Puedo otorgar un poder si estoy en el exterior?",
+    "description": "Sí, podés otorgarlo ante un notario del país donde estés con legalización o apostilla, o hacerlo en Uruguay antes de viajar.",
+    "content": "Poder notarial exterior viaje notario país extranjero legalización apostilla representación Uruguay antes viajar",
+    "url": "/servicios/poderes.html#poder-exterior",
+    "category": "Pregunta frecuente",
+    "keywords": ["poder exterior", "notario extranjero", "viaje", "apostilla"]
+  },
+  {
+    "id": "faq-honorarios",
+    "title": "¿Cómo se calculan los honorarios notariales?",
+    "description": "Los honorarios están regulados por el arancel de la Asociación de Escribanos del Uruguay (AEU). Se informan en la consulta inicial.",
+    "content": "Honorarios notariales arancel AEU Asociación Escribanos Uruguay regulado costo precio consulta estimado transparente",
+    "url": "/servicios/compraventa.html#honorarios",
+    "category": "Pregunta frecuente",
+    "keywords": ["honorarios", "arancel", "AEU", "costo", "precio"]
+  },
+  {
+    "id": "faq-contrato-privado",
+    "title": "¿Diferencia entre contrato privado y protocolizado?",
+    "description": "El contrato privado vale entre las partes. El protocolizado tiene fecha cierta y fe pública notarial, mayor seguridad frente a terceros.",
+    "content": "Contrato privado protocolizado fecha cierta fe pública notarial terceros solidez jurídica diferencia partes validez",
+    "url": "/servicios/contratos.html#protocolizacion",
+    "category": "Pregunta frecuente",
+    "keywords": ["contrato privado", "protocolizado", "fecha cierta", "fe pública"]
+  }
+]

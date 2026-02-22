@@ -1,0 +1,86 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 280 60"
+  width="280"
+  height="60"
+  role="img"
+  aria-label="Andrea Cambón Escribana"
+>
+  <title>Andrea Cambón Escribana</title>
+  <desc>Logotipo de Andrea Cambón, Escribana Pública en Pocitos, Montevideo</desc>
+
+  <!-- ── Monograma AC ── -->
+  <!-- Fondo cuadrado redondeado azul marino -->
+  <rect x="0" y="4" width="52" height="52" rx="6" ry="6" fill="#1a2c4e"/>
+
+  <!-- Letra A -->
+  <!-- Trazo izquierdo diagonal -->
+  <line x1="10" y1="44" x2="22" y2="16" stroke="#b89d5e" stroke-width="2.8"
+        stroke-linecap="round"/>
+  <!-- Trazo derecho diagonal -->
+  <line x1="22" y1="16" x2="34" y2="44" stroke="#b89d5e" stroke-width="2.8"
+        stroke-linecap="round"/>
+  <!-- Barra central de la A -->
+  <line x1="14" y1="34" x2="30" y2="34" stroke="#b89d5e" stroke-width="2.2"
+        stroke-linecap="round"/>
+
+  <!-- Separador vertical delgado dorado -->
+  <line x1="40" y1="16" x2="40" y2="44" stroke="#b89d5e" stroke-width="1.2"
+        stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Letra C (arco) -->
+  <path
+    d="M50 20 C42 18, 36 24, 36 30 C36 36, 42 42, 50 40"
+    fill="none"
+    stroke="#b89d5e"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+
+  <!-- ── Línea decorativa separadora ── -->
+  <line x1="62" y1="12" x2="62" y2="48" stroke="#e5e5e5" stroke-width="1"
+        stroke-linecap="round"/>
+
+  <!-- ── Textos ── -->
+
+  <!-- Nombre principal: Andrea Cambón -->
+  <text
+    x="72"
+    y="34"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="20"
+    font-weight="600"
+    letter-spacing="0.5"
+    fill="#1a2c4e"
+  >Andrea Camb&#243;n</text>
+
+  <!-- Línea dorada bajo el nombre -->
+  <line x1="72" y1="38" x2="272" y2="38" stroke="#b89d5e" stroke-width="0.8"
+        opacity="0.6"/>
+
+  <!-- Subtítulo: Escribana -->
+  <text
+    x="72"
+    y="50"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-size="9.5"
+    font-weight="700"
+    letter-spacing="3.5"
+    fill="#b89d5e"
+  >ESCRIBANA</text>
+
+  <!-- Punto decorativo dorado -->
+  <circle cx="152" cy="46.5" r="1.5" fill="#b89d5e" opacity="0.7"/>
+
+  <!-- Subtítulo secundario: Pocitos · Montevideo -->
+  <text
+    x="158"
+    y="50"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-size="8"
+    font-weight="400"
+    letter-spacing="1.5"
+    fill="#a0a0a0"
+  >POCITOS · MONTEVIDEO</text>
+
+</svg>

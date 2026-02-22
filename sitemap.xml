@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+
+  <!-- Página de inicio -->
+  <url>
+    <loc>https://www.escribanacambon.com/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Servicios – índice -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Compraventa -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/compraventa.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Poderes -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/poderes.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Sucesiones -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/sucesiones.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Certificaciones -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/certificaciones.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Contratos -->
+  <url>
+    <loc>https://www.escribanacambon.com/servicios/contratos.html</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Acerca de mí -->
+  <url>
+    <loc>https://www.escribanacambon.com/acerca-de-mi/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://www.escribanacambon.com/contacto/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Búsqueda -->
+  <url>
+    <loc>https://www.escribanacambon.com/busqueda/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

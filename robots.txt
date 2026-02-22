@@ -1,0 +1,14 @@
+# robots.txt – Andrea Cambón Escribana
+# https://www.escribanacambon.com
+
+User-agent: *
+Allow: /
+
+# Bloquear la API del formulario a crawlers
+Disallow: /api/
+
+# Bloquear archivos de datos internos
+Disallow: /assets/data/
+
+# Sitemap
+Sitemap: https://www.escribanacambon.com/sitemap.xml
